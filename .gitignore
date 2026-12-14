@@ -1,0 +1,32 @@
+# Repositório público exclusivo para documentação e Releases do Ger Estoque Mobile.
+# NUNCA commitar código-fonte, chaves privadas, bancos ou arquivos de build.
+www/
+src/
+src-tauri/
+app-mobile/
+android/
+ios/
+node_modules/
+dist/
+build/
+target/
+package.json
+package-lock.json
+capacitor.config.json
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db
